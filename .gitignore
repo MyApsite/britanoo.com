@@ -1,0 +1,16 @@
+# Joomla кэш и временные файлы
+/cache/
+/administrator/cache/
+/tmp/
+/logs/
+/administrator/logs/
+*.log
+*.log.php
+
+# Бэкапы Akeeba (не тащим в git)
+/administrator/components/com_akeeba/backup/
+
+# Системное
+.DS_Store
+Thumbs.db
+.ftpquota

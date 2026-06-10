@@ -1,0 +1,30 @@
+
+@font-face {
+  font-family: 'DejaVuSans';
+	src: url('/templates/protostar/fonts/DejaVuSans/DejaVuSans-ExtraLight.eot?#iefix') format('embedded-opentype'),  
+			url('/templates/protostar/fonts/DejaVuSans/DejaVuSans-ExtraLight.woff') format('woff'), 
+			url('/templates/protostar/fonts/DejaVuSans/DejaVuSans-ExtraLight.ttf')  format('truetype'), 
+			url('/templates/protostar/fonts/DejaVuSans/DejaVuSans-ExtraLight.svg#DejaVuSans-ExtraLight') format('svg');
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'DejaVuSans';
+	src: url('/templates/protostar/fonts/DejaVuSans/DejaVuSans.eot?#iefix') format('embedded-opentype'),  
+			url('/templates/protostar/fonts/DejaVuSans/DejaVuSans.woff') format('woff'), 
+			url('/templates/protostar/fonts/DejaVuSans/DejaVuSans.ttf')  format('truetype'), 
+			url('/templates/protostar/fonts/DejaVuSans/DejaVuSans.svg#DejaVuSans') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'DejaVuSans';
+	src: url('/templates/protostar/fonts/DejaVuSans/DejaVuSans-Bold.eot?#iefix') format('embedded-opentype'),  
+			url('/templates/protostar/fonts/DejaVuSans/DejaVuSans-Bold.woff') format('woff'), 
+			url('/templates/protostar/fonts/DejaVuSans/DejaVuSans-Bold.ttf')  format('truetype'), 
+			url('/templates/protostar/fonts/DejaVuSans/DejaVuSans-Bold.svg#DejaVuSans-Bold') format('svg');
+  font-weight: 700;
+  font-style: normal;
+}
+

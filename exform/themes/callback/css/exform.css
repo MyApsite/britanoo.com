@@ -1,0 +1,77 @@
+@import url("../../../css/mform.css");
+.modal-box {
+	width: 100%;
+}
+
+
+.exform_wrapper.callback input[type="text"]:focus, .exform_wrapper.callback .exform_wrapper textarea:focus {background:#ffd;}
+.exform_wrapper.callback .inpt_wrpr {
+	display: flex;
+	margin-bottom: 70px;
+	justify-content: center;
+}
+.exform_wrapper.callback input[type="text"]:focus, .exform_wrapper.callback .exform_wrapper textarea:focus {
+	background: none;
+	border-color: inherit;
+}
+.exform-input {
+	margin: 0 15px;
+	width: 100%;
+	max-width: 285px;
+	position: relative;
+}
+.exform-input input {
+	width: 100%;
+	height: auto;
+	font-size: 17px;
+	line-height: 1.2;
+	background: none;
+	color: #fff;
+	box-shadow: none;
+	border: 1px solid #FFFFFF;
+	border-radius: 2px;
+	padding: 13px 15px;
+	margin-bottom: 25px;
+}
+.exform-input input::placeholder {
+	color: #fff !important;
+	opacity: 1;
+}
+
+
+.exform_wrapper.callback div.err {
+	height:0; 
+	position: absolute;
+	left:0; 
+	top:-25px;
+}
+
+.exform-input input.send_btn {   
+	background: #fff;
+	color: #222;
+}
+
+.exform_wrapper.callback .exf_captcha input[type="text"], .exform_wrapper.callback .captcha_img {float:left;}
+.exform_wrapper.callback .exf_captcha input[type="text"] {width:130px;}
+.exform_wrapper.callback .captcha_img {width:160px; height:34px; margin:2px 0 0 4px;} 
+#mf_captcha_callback {width:160px; border:solid 1px #ccc;}
+.exform_wrapper.callback .exf_captcha a {display:block; width:32px; height:32px; float:right; margin:4px -10px 0 0; background:url(refresh.png);}
+
+.exform_wrapper.callback.finmsg {width:400px; min-height:50px; padding:10px; position:absolute; left:50%; top:50%; margin:-60px 0 0 -200px;}
+.exform_wrapper.callback.finmsg p{text-align:center;}
+.exf_captcha {display: none;}
+.close_btn {
+	width: 32px !important;
+	background-color: transparent;
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	border: none;
+	cursor: pointer;
+}
+
+.close_btn:focus { outline: none; }
+
+.lab{
+	font-size:13px;
+}
